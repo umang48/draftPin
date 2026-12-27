@@ -1,0 +1,7 @@
+DraftPin WordPress.org Directory Banner Specification
+------------------------------------------------------
+Recommended assets to add before WordPress.org SVN submission:
+- banner-772x250.png (standard header banner, #4F46E5 primary palette)
+- banner-1544x500.png (retina header banner)
+- icon-128x128.png / icon-256x256.png (exported from assets/icon.svg)
+- screenshot-1.png .. screenshot-4.png (captured from live WordPress instance)
